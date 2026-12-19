@@ -189,7 +189,10 @@ Per-repo counts appear in **B-Q2**, and Section 3.2.4 will explicitly state that
 ---
 
 ## References
-[1] J. Yu, X. Xie, C. Zhang, S. Chen, Y. Li, and W. Shen, "Bugs in Pods: Understanding Bugs in Container Runtime Systems," in *Proc. ISSTA*, 2024, pp. 1364–1376.
-[2] T. Ridge, D. Sheets, T. Tuerk, A. Giugliano, A. Madhavapeddy, and P. Sewell, "SibylFS: Formal Specification and Oracle-Based Testing for POSIX and Real-World File Systems," in *Proc. SOSP*, 2015, pp. 38–53.
-[3] Open Container Initiative, "OCI Runtime Specification" & "OCI Runtime Tools," 2026.
-[4] C. S. Xia et al., "Agentless," arXiv:2407.01489, 2024; SWE-agent, "mini-swe-agent," 2026; I. Bouzenia et al., "RepairAgent," *Proc. ICSE*, 2025.
+
+- [1] J. Yu, X. Xie, C. Zhang, S. Chen, Y. Li, and W. Shen, "Bugs in Pods: Understanding Bugs in Container Runtime Systems," in *Proc. ISSTA*, 2024, pp. 1364–1376.
+- [2] T. Ridge, D. Sheets, T. Tuerk, A. Giugliano, A. Madhavapeddy, and P. Sewell, "SibylFS: Formal Specification and Oracle-Based Testing for POSIX and Real-World File Systems," in *Proc. SOSP*, 2015, pp. 38–53.
+- [3] Open Container Initiative, "OCI Runtime Specification" and "OCI Runtime Tools," 2026.
+- [4] C. S. Xia, Y. Deng, S. Dunn, and L. Zhang, "Agentless: Demystifying LLM-based Software Engineering Agents," arXiv:2407.01489, 2024.
+- [5] SWE-agent Team, "mini-swe-agent," 2026.
+- [6] I. Bouzenia, P. Devanbu, and M. Pradel, "RepairAgent: An Autonomous, LLM-Based Agent for Program Repair," in *Proc. ICSE*, 2025.
